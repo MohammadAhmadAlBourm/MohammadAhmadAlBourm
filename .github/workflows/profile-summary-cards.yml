@@ -1,15 +1,9 @@
 name: GitHub Profile Summary Cards
 
 on:
-  # Runs every day at 00:00 UTC
-  schedule:
-    - cron: "0 0 * * *"
-  # Lets you trigger it manually from the Actions tab
+  # Automatic runs are turned off: the profile README no longer uses these cards.
+  # Start it manually from the Actions tab if you need them again.
   workflow_dispatch:
-  # Also runs whenever you push to main
-  push:
-    branches:
-      - main
 
 permissions:
   contents: write
